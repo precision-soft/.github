@@ -25,7 +25,7 @@ flowchart LR
     subgraph Prepared
         stock[Stock reserved] --> picking[Picked and packed]
     end
-    subgraph Delivered
+    subgraph transit [On its way]
         courier[Courier] --> invoice[Invoice] --> tracking[Tracked to the door]
     end
     price --> stock
